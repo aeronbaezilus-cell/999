@@ -1,0 +1,12 @@
+{
+  "appId": "com.symphonynine.player",
+  "appName": "Symphony No. 9",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "unpkg.com",
+      "cdn.jsdelivr.net"
+    ]
+  }
+}
